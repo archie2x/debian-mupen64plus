@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = git@github.com:mupen64plus/mupen64plus-video-glide64mk2
+	branch = master
+	commit = d82d5715111bc50cf6dd8066e531e9cc6fbb9eab
+	parent = b9833e984ed926162b1b6d832365eeb6da7564f6
+	method = merge
+	cmdver = 0.4.9

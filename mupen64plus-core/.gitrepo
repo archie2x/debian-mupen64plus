@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = git@github.com:mupen64plus/mupen64plus-core
+	branch = master
+	commit = 90ed6cd74e07dfa44e51a3ec114fde2468a50dd7
+	parent = d5c40d8c7e5a8c822454365eae68412f47a68148
+	method = merge
+	cmdver = 0.4.9
